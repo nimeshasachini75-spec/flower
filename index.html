@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        /* Basic body styling for centering and font */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Label styling (added for better look) */
+        label {
+            display: block;
+            margin-bottom: 0.3rem;
+            font-weight: 500;
+            color: #444;
+            font-size: 0.9rem;
+        }
+
+        /* Outer box styles */
+        .box-outer {
+            border: 1px solid #ccc;
+            background-color: #FFFFFF;
+            margin-bottom: 1rem;
+            padding: 2rem;
+            border-radius: .5rem;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+        }
+
+        /* Heading styles */
+        .heading {
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: #333;
+        }
+
+        /* Input control styles */
+        .input-control {
+            transition: border .1s linear 0s, box-shadow .1s, width .25s, color .2s;
+            border: 1px solid #ced4da;
+            box-shadow: 0 1px 3px rgb(50 50 93 / 10%), 0 1px 0 rgb(0 0 0 / 2%);
+            display: block;
+            width: 100%;
+            padding: .6rem .75rem;
+            font-size: .969rem;
+            font-weight: 400;
+            line-height: 1.6;
+            color: #212529;
+            background-color: #FFF;
+            background-clip: padding-box;
+            appearance: none;
+            border-radius: .25rem;
+            margin-bottom: 1.25rem;
+            box-sizing: border-box;
+        }
+
+        .input-control:focus {
+            border-color: #9fd4fc;
+            box-shadow: 0 0 0 4px rgb(0 149 255 / 15%);
+            background-color: #fffffa;
+            outline: 0;
+        }
+
+        /* Button styles */
+        .button {
+            color: #FFFFFF;
+            box-shadow: 0 1px 3px rgb(50 50 93 / 10%), 0 1px 0 rgb(0 0 0 / 2%);
+            background: linear-gradient(#6dbd45, #51a326);
+            border: 0;
+            padding: .75rem;
+            border-radius: .25rem;
+            width: 100%;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 0.5rem;
+        }
+
+        .button:focus, .button:hover {
+            background: linear-gradient(#5EA534, #519327);
+        }
+
+        hr {
+            margin: 1.5rem 0;
+            border: 0;
+            border-top: 1px solid #eaeaea;
+        }
+
+        .terms {
+            font-size: 0.85rem;
+            color: #666;
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .terms a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .terms a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Form -->
+    <div class="box-outer">
+        <form name="signup_form" method="post" action="" autocomplete="off">
+            <h2 class="heading">Sign Up Form</h2>
+
+            <label>First Name</label>
+            <input type="text" name="first_name" class="input-control" placeholder="Your first name">
+
+            <label>Last Name</label>
+            <input type="text" name="last_name" class="input-control" placeholder="Your last name">
+
+            <label>Email</label>
+            <input type="text" name="email" class="input-control" placeholder="Your email address">
+
+            <label>New Password</label>
+            <input type="password" name="password" class="input-control" placeholder="Create a password">
+
+            <input type="submit" name="submit" class="button" value="Signup Now For FREE">
+        </form>
+        <hr>
+        <div class="terms">By clicking Sign Up, you are indicating that you have read and agree to the <a href="#" target="_blank">Terms of Use</a> and <a href="#" target="_blank">Privacy Policy</a>.</div>
+    </div>
+    <!-- Form End -->
+</body>
+</html>
